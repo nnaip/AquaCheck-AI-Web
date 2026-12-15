@@ -1,0 +1,78 @@
+{
+  "source_sha256": "8933822da54a09aa99c5a162fdfebd6fe520b90476d03a48d4b4bb50d79b902e",
+  "features": [
+    "ph",
+    "Hardness",
+    "Solids",
+    "Chloramines",
+    "Sulfate",
+    "Conductivity",
+    "Organic_carbon",
+    "Trihalomethanes",
+    "Turbidity"
+  ],
+  "classes": [
+    0,
+    1
+  ],
+  "test_samples": 819,
+  "demo_samples": 2,
+  "label_mismatches": 0,
+  "max_probability_difference": 2.499586124887765e-07,
+  "original_accuracy": 0.652014652014652,
+  "onnx_accuracy": 0.652014652014652,
+  "inputs": [
+    "ph",
+    "Hardness",
+    "Solids",
+    "Chloramines",
+    "Sulfate",
+    "Conductivity",
+    "Organic_carbon",
+    "Trihalomethanes",
+    "Turbidity"
+  ],
+  "outputs": [
+    "label",
+    "probabilities"
+  ],
+  "demo": [
+    {
+      "input": {
+        "ph": 7.2,
+        "Hardness": 195,
+        "Solids": 21000,
+        "Chloramines": 7.1,
+        "Sulfate": 330,
+        "Conductivity": 420,
+        "Organic_carbon": 14.2,
+        "Trihalomethanes": 65,
+        "Turbidity": 3.8
+      },
+      "label": 0,
+      "probabilities": [
+        0.5658115744590759,
+        0.4341884255409241
+      ]
+    },
+    {
+      "input": {
+        "ph": 7.2,
+        "Hardness": 400,
+        "Solids": 21000,
+        "Chloramines": 7.1,
+        "Sulfate": 500,
+        "Conductivity": 420,
+        "Organic_carbon": 14.2,
+        "Trihalomethanes": 65,
+        "Turbidity": 3.8
+      },
+      "label": 1,
+      "probabilities": [
+        0.35004138946533203,
+        0.649958610534668
+      ]
+    }
+  ],
+  "note": "Pemeriksaan kesetaraan ONNX CPU dengan pipeline asli; bukan validasi eksternal atau pengujian browser."
+}

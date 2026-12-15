@@ -1,0 +1,117 @@
+{
+  "model": "Random Forest",
+  "features": [
+    "ph",
+    "Hardness",
+    "Solids",
+    "Chloramines",
+    "Sulfate",
+    "Conductivity",
+    "Organic_carbon",
+    "Trihalomethanes",
+    "Turbidity"
+  ],
+  "train_size": 2457,
+  "test_size": 819,
+  "metrics": {
+    "Accuracy": 0.652014652014652,
+    "Precision": 0.5757575757575758,
+    "Recall": 0.415625,
+    "Specificity": 0.8036072144288577,
+    "F1-Score": 0.4827586206896552
+  },
+  "confusion_matrix": [
+    [
+      401,
+      98
+    ],
+    [
+      187,
+      133
+    ]
+  ],
+  "feature_medians": {
+    "ph": 7.035036795196814,
+    "Hardness": 196.9032467083208,
+    "Solids": 20834.294278345147,
+    "Chloramines": 7.106043485706114,
+    "Sulfate": 333.17325416429685,
+    "Conductivity": 424.9669947448051,
+    "Organic_carbon": 14.200557221783868,
+    "Trihalomethanes": 66.39823323972962,
+    "Turbidity": 3.965647066605856
+  },
+  "feature_ranges": {
+    "ph": {
+      "min": 0.2274990502021987,
+      "max": 13.54124023656798
+    },
+    "Hardness": {
+      "min": 47.432,
+      "max": 323.124
+    },
+    "Solids": {
+      "min": 320.942611274359,
+      "max": 61227.19600771213
+    },
+    "Chloramines": {
+      "min": 1.6839925807280034,
+      "max": 13.043806107761023
+    },
+    "Sulfate": {
+      "min": 129.00000000000003,
+      "max": 481.0306423059972
+    },
+    "Conductivity": {
+      "min": 181.483753985146,
+      "max": 753.3426195583046
+    },
+    "Organic_carbon": {
+      "min": 4.371898608441143,
+      "max": 27.00670661116601
+    },
+    "Trihalomethanes": {
+      "min": 0.7379999999999995,
+      "max": 124.0
+    },
+    "Turbidity": {
+      "min": 1.4922066153042484,
+      "max": 6.739
+    }
+  },
+  "sklearn_version": "1.6.1",
+  "python_version": "3.13.18",
+  "numpy_version": "2.4.6",
+  "pandas_version": "2.2.3",
+  "joblib_version": "1.6.0",
+  "optimization": {
+    "method": "GridSearchCV",
+    "cv_folds": 5,
+    "selection_metric": "f1",
+    "best_params": {
+      "classifier__max_depth": 12,
+      "classifier__max_features": 0.7,
+      "classifier__min_samples_leaf": 5
+    },
+    "best_cv_f1": 0.5025323688181283,
+    "candidate_count": 18
+  },
+  "baseline_metrics": {
+    "Accuracy": 0.6532356532356532,
+    "Precision": 0.5743801652892562,
+    "Recall": 0.434375,
+    "Specificity": 0.7935871743486974,
+    "F1-Score": 0.49466192170818507
+  },
+  "baseline_confusion_matrix": [
+    [
+      396,
+      103
+    ],
+    [
+      181,
+      139
+    ]
+  ],
+  "evaluation_note": "Same previously examined test split; not independent external validation."
+}
